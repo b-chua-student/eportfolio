@@ -14,8 +14,8 @@ return new class extends Migration
         Schema::create('tech_stack', function (Blueprint $table) {
             $table->id();
             $table->string('name');
-            $table->string('badge_url');
-            $table->string('website_url');
+            $table->string('badge_url')->nullable();
+            $table->string('website_url')->nullable();
         });
     }
 

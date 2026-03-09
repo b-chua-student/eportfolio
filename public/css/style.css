@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+:root {
+    --spacer: 1rem;
+}
+
+p {
+    letter-spacing: -0.5px;
+    margin: 0 !important;
+}
+
+h1 {
+    letter-spacing: -5px;
+}
+
+html, body {
+    overflow-x: scroll;
+    overflow-y: hidden;
+    height: 100%;
+    background-color: #d3d3d3;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+
+.h-xl {
+    font-size: 64px;
+}
+
+.p-xl {
+    padding: calc(var(--spacer) * 6) !important;
+}
+
+.p-xxl {
+    padding: calc(var(--spacer) * 8) !important;
+}
+
+img .bg-img {
+    mix-blend-mode: color-dodge;
+}
+
+a {
+    text-color: #000;
+}

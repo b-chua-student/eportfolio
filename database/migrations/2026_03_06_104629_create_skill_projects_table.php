@@ -14,9 +14,9 @@ return new class extends Migration
         Schema::disableForeignKeyConstraints();
 
         Schema::create('skill_projects', function (Blueprint $table) {
-            $table->foreignId('skill_id')->constrained('skills')->cascadeOnDelete();
+            $table->foreignId('skills_id')->constrained('skills')->cascadeOnDelete();
             $table->foreignId('projects_id')->constrained('projects')->cascadeOnDelete();
-            $table->primary(['skill_id', 'projects_id']);
+            $table->primary(['skills_id', 'projects_id']);
         });
 
         Schema::enableForeignKeyConstraints();

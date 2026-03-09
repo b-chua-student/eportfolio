@@ -16,12 +16,12 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $this->call([
-            MeTestSeeder::class,
-            ProjectsTestSeeder::class,
-            SkillTestSeeder::class,
-            TechStackTestSeeder::class,
-            SkillProjectsTestSeeder::class,
-            SkillTechStackTestSeeder::class
+            MeSeeder::class,
+            ProjectsSeeder::class,
+            SkillsSeeder::class,
+            TechStacksSeeder::class,
+            ProjectSkillsSeeder::class,
+            SkillTechStacksSeeder::class
         ]);
     }
 }
